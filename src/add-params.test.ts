@@ -21,14 +21,14 @@ test("addParams: basic usage", () => {
 
 test("addParams: asURL option returns a URL instance", () => {
   const result = addParams(
-    "https://ultirequiem.com",
+    "https://ultirequiem.xyz",
     { hey: 34 },
     {
       asURL: true,
     },
   );
   expect(result instanceof URL).toBeTruthy();
-  expect(result.toString()).toBe("https://ultirequiem.com/?hey=34");
+  expect(result.toString()).toBe("https://ultirequiem.xyz/?hey=34");
 });
 
 test("addParams: arrays, nested objects, and defaults from the polished example", () => {

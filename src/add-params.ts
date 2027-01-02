@@ -13,8 +13,8 @@ import type { SerializeOptions } from "./types.js";
  *
  * @example
  * ```ts
- * addParams("https://ultirequiem.com", { hello: "world", author: "Eliaz" });
- * //=> "https://ultirequiem.com/?hello=world&author=Eliaz"
+ * addParams("https://ultirequiem.xyz", { hello: "world", author: "Eliaz" });
+ * //=> "https://ultirequiem.xyz/?hello=world&author=Eliaz"
  *
  * addParams("https://api.com", { tags: ["tech", "ai"] });
  * //=> "https://api.com/?tags=tech&tags=ai"
