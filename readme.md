@@ -16,8 +16,8 @@ npm install ultraqs
 ```javascript
 import { addParams } from "ultraqs";
 
-addParams("https://ultirequiem.com", { page: 33, author: "Me", share: false });
-//=> https://ultirequiem.com/?page=33&author=Me&share=false
+addParams("https://ultirequiem.xyz", { page: 33, author: "Me", share: false });
+//=> https://ultirequiem.xyz/?page=33&author=Me&share=false
 
 addParams("https://api.com", {
   tags: ["tech", "ai"],
