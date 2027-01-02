@@ -1,9 +1,9 @@
 import { addParams, build, parse, query, stringify, t } from "../src/index.js";
 
 console.log(
-  addParams("https://ultirequiem.com", { hello: "world", author: "Eliaz" }),
+  addParams("https://ultirequiem.xyz", { hello: "world", author: "Eliaz" }),
 );
-//=> https://ultirequiem.com/?hello=world&author=Eliaz
+//=> https://ultirequiem.xyz/?hello=world&author=Eliaz
 
 console.log(
   addParams("https://api.com", {
